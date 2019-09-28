@@ -7,27 +7,21 @@
 
 进展：
 
-在Raspberry Pi 3上实现了FrameBuffer，可以通过内核代码写FrameBuffer的方式在屏幕上画图。
+在Raspberry Pi 3上实现了FrameBuffer以及在此基础上的console，可以通过修改FrameBuffer的方式在屏幕上画图。
 
 ### ucore-plus在Raspberry Pi上对VideoCore IV GPU和OpenGL的支持 (by 贾越凯)
 平台：Raspberry Pi Zero
 
-进展：
+成果：
 
 使用Rust实现了VideoCore IV GPU的驱动程序（在内核态和用户态下），补充了需要的syscall；
 完成了一部分OpenGL的接口（另有一部分使用CPU实现尚未合并），可以在用户态调用OpenGL的API画3D图。
 
 1. [Raspberry PI Zero V1.2](https://www.raspberrypi.org/products/raspberry-pi-zero/)，片上系统为 Broadcom BCM2835，包含一块 ARM1176JZF-S CPU 和 VideoCore IV GPU(VC4)，包含两个 Micro USB 接口(电源和数据)，一个 Mini HDMI 接口，可以使用串口进行通信
 
-2. Mailbox：ARM CPU和VC4 GPU之间的信息通道，获得framebuffer大小
+2. Mailbox：ARM CPU和VC4 GPU之间的信息通道，获得framebuffer大小、基址，请求、释放显存
 
-3. framebuffer:
-   1. 向屏幕中输出字符
-   2. 系统调用：
-      1. open ("fb:0")
-      2. ioctl
-      3. mmap
-   3. VFS设备
+3. framebuffer: 包括地址映射，系统调用等
 
 ### Linux系统在Raspberry Pi上对VideoCore IV GPU的支持 (by Linux Developer Eric Anholt)
 平台：Raspberry Pi上Linux系统

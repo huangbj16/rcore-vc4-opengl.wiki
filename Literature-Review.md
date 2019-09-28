@@ -25,3 +25,7 @@
 最早是hackdriver，它使用 mmap 使得能够在用户态访问 V3D IO 地址和显存地址，将内存中的一段区域作为 framebuffer 进行绘制，并将渲染的结果(一个彩色三角形) dump 到文件中。
 
 然后是在Linux内核中完成了对VideoCore IV的支持，包括DRM和Mesa。DRM(Direct Rendering Manager) 是对GPU进行动态调度的子系统。Mesa3D 是开源的 OpenGL (ES) 实现，它将 OpenGL 函数翻译为 GPU 命令，通过 ioctl 传给 DRM 来完成绘制。
+
+以下是我们调研的文献：
+
+[uCore plus 上 VideoCore IV 显卡驱动的移植与 OpenGL ES 的实现](https://github.com/oscourse-tsinghua/OS2018spring-projects-g14/blob/master/report/final/doc.md)

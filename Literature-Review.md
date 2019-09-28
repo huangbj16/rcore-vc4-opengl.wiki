@@ -29,3 +29,13 @@
 以下是我们调研的文献：
 
 [uCore plus 上 VideoCore IV 显卡驱动的移植与 OpenGL ES 的实现](https://github.com/oscourse-tsinghua/OS2018spring-projects-g14/blob/master/report/final/doc.md)
+
+[Mesa support for VC4](https://github.com/mesa3d/mesa/tree/master/src/gallium/drivers/vc4)
+
+[Linux DRM support for VC4](https://github.com/raspberrypi/linux/tree/rpi-4.14.y/drivers/gpu/drm/vc4)
+
+[hackdriver](https://github.com/phire/hackdriver)
+
+[rCore offcial project](https://github.com/rcore-os/rCore)
+
+[Raspberry Pi 3B+ Introduction](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)

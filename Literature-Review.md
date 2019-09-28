@@ -41,3 +41,5 @@
 [rCore offcial project](https://github.com/rcore-os/rCore)
 
 [Raspberry Pi 3B+ Introduction](https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/)
+
+[VideoCore IV Documentation](https://docs.broadcom.com/docs-and-downloads/docs/support/videocore/VideoCoreIV-AG100-R.pdf)

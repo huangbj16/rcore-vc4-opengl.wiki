@@ -7,3 +7,5 @@ Diffrence between usize and u32: [Stackoverflow](https://stackoverflow.com/quest
 \#\# Token-pasting operator in C: [Description](https://www.geeksforgeeks.org/and-operators-in-c/)
 
 macros in rust: [reference](https://github.com/rcore-os/aarch64/blob/master/src/regs/tcr_el1.rs)
+
+指针的使用：![](https://www.langzi.me/entry/84)，![](http://ju.outofmemory.cn/entry/178343)

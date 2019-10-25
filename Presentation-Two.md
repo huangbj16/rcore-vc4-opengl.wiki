@@ -57,6 +57,4 @@ ucore-plus在Raspberry Pi上对VideoCore IV GPU和OpenGL的支持 (by 贾越凯)
 
 1. 完整移植内核态部分代码
 
-2. 检查可执行文件依赖的musl的系统调用，补充syscall
-
-3. 调通驱动，通过编写用户态程序验证正确性
+2. 通过编写用户态程序验证移植正确性，同时检查和补充musl依赖的syscall

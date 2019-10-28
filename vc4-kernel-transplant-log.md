@@ -11,3 +11,5 @@ macros in rust: [reference](https://github.com/rcore-os/aarch64/blob/master/src/
 指针的使用：[指针](https://www.langzi.me/entry/84)，[解决use of moved value](http://ju.outofmemory.cn/entry/178343)
 
 reference & dereference explanation: [rust-docs](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html)
+
+How to get a pointer to a containing struct from a pointer to a member?: [use macro_rules!](https://stackoverflow.com/questions/38819569/how-to-get-a-pointer-to-a-containing-struct-from-a-pointer-to-a-member)

@@ -1,4 +1,4 @@
-useful links:
+### Useful Links:
 
 When using Intellij-Rust, Encountered Error: File is not included in module tree. [Issue](https://github.com/intellij-rust/intellij-rust/issues/4302)
 
@@ -13,3 +13,7 @@ macros in rust: [reference](https://github.com/rcore-os/aarch64/blob/master/src/
 reference & dereference explanation: [rust-docs](https://doc.rust-lang.org/book/ch04-02-references-and-borrowing.html)
 
 How to get a pointer to a containing struct from a pointer to a member?: [use macro_rules!](https://stackoverflow.com/questions/38819569/how-to-get-a-pointer-to-a-containing-struct-from-a-pointer-to-a-member)
+
+### Questions unsolved:
+
+is check (xxx is NULL) necessary in rust? or can be ignored?

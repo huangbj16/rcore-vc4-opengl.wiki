@@ -18,6 +18,6 @@ How to get a pointer to a containing struct from a pointer to a member?: [use ma
 
 is check (xxx is NULL) necessary in rust? or can be ignored?
 
-where can I find all these C CONST such as E_INVAL?
+where can I find all these C CONST such as E_INVAL? Answer: Define in kernel/src/syscall/mod.rs
 
 what does `__u32 pad:24;` means in C?
